@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leaflet CSS override to support Tailwind */
+.leaflet-container {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.leaflet-tooltip {
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10) !important;
+  border-radius: 10px !important;
+  padding: 8px 12px !important;
+  background: white !important;
+  color: #1D1D1F !important;
+}
+
+.leaflet-tooltip-arrow {
+  display: none !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #AEAEB2;
+  border-radius: 99px;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #F5F5F7;
+  color: #1D1D1F;
+}
